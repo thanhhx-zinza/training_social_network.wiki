@@ -13,6 +13,7 @@
 - Hotfix with issue id: `fix/{issue_id}/name_in_english_and_snake_case`
 - Hotfix without issue id: `fix/name_in_english_and_snake_case`
 
-## 3. PR template
+## 3. PR
 
 - Follow the PR template
+- Always use `git rebase` to update latest code from `master` branch
