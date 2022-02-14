@@ -4,6 +4,7 @@
 
 - Use VS Code
 - Use [Editor Config](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
+- Naming conventions: https://github.com/alexeymezenin/laravel-best-practices#follow-laravel-naming-conventions
 
 ## 2. Branch name
 
